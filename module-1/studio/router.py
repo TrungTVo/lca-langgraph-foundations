@@ -32,7 +32,7 @@ builder.add_conditional_edges(
     # If the latest message (result) from assistant is a not a tool call -> tools_condition routes to END
     tools_condition,
 )
-builder.add_edge("tools", END)
+builder.add_edge("tools", "tool_calling_llm")
 
 # Compile graph
 graph = builder.compile()
